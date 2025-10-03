@@ -1,0 +1,7 @@
+
+-p donde esta mi db context
+-s Start, donde esta mi ninicial
+-o Donde, en Data y crea carpeta Migrations
+dotnet ef migrations add MiPrimeraMigracion -p Infraestructura -s API -o Data/Migrations
+
+dotnet ef database update -p Infraestructura -s API

@@ -1,0 +1,6 @@
+@empleadosBackend_HostAddress = http://localhost:5101
+
+GET {{empleadosBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
